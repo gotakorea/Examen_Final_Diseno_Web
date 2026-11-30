@@ -1,0 +1,102 @@
+body {
+    background-color: #e9f0f8;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px 15px;
+    color: #243447;
+}
+
+.contenedor {
+    background-color: white;
+    border: 2px solid #1e5799;
+    width: 420px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #174a7e;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.menu {
+    margin-top: 30px;
+}
+
+.boton, button {
+    display: block;
+    background-color: #1769aa;
+    color: white;
+    border: 1px solid #124f82;
+    padding: 12px;
+    margin: 15px auto;
+    width: 75%;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton:hover, button:hover {
+    background-color: #0f4775;
+}
+
+form {
+    text-align: left;
+    margin-top: 25px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #9aabbc;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.volver {
+    display: block;
+    color: #1769aa;
+    margin-top: 20px;
+    text-decoration: none;
+}
+
+.total {
+    background-color: #e3f2e5;
+    padding: 12px;
+    border: 1px solid #6aa876;
+}
+
+.mensaje {
+    padding: 15px;
+    border: 1px solid;
+    font-weight: bold;
+}
+
+.correcto {
+    color: #17652b;
+    background-color: #e3f2e5;
+    border-color: #6aa876;
+}
+
+.error {
+    color: #9b2020;
+    background-color: #f8e4e4;
+    border-color: #c77b7b;
+}

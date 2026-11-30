@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado de inicio de sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Resultado</h1>
+
+        {% if correcto %}
+            <p class="mensaje correcto">{{ mensaje }}</p>
+        {% else %}
+            <p class="mensaje error">{{ mensaje }}</p>
+        {% endif %}
+
+        <a class="boton" href="{{ url_for('ejercicio2') }}">Volver a ingresar</a>
+        <a class="volver" href="{{ url_for('inicio') }}">Volver al menú principal</a>
+    </div>
+</body>
+</html>
